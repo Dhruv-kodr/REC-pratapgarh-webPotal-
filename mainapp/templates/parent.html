@@ -1,0 +1,163 @@
+{% load static %}
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>REC PRATAPGARH :: HOME</title>
+    <link rel="stylesheet" href="{% static 'CSS/style.css' %}">
+    <link rel="stylesheet" href="{% static 'CSS/bootstrap.css' %}">
+
+    <!-- favicon start -->
+     <link rel="shortcut icon" href="static\IMG\logo1.png" type="image/x-icon">
+    <!-- favicon end -->
+
+    <!-- font start -->
+      <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css" integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <!-- font end -->
+</head>
+<body>
+    <!-- outer start -->
+     <div class="container-fluid" style="background-color:rgb(235, 236, 236);">
+        
+        <!-- top navbar start -->
+         <div class="row py-1 d-flex align-items-center" style="background-color: rgb(16, 80, 182);">
+            <div class="col-sm-4 text-white">
+                <h6> Saturday, 2 August, 2025 at 04:30 AM  </h6>
+            </div>
+            <div class="col-sm-8 text-end pt-2">
+                <ul class="list-unstyled list-inline">
+                    <li class="list-inline-item"><a href="#" class="text-decoration-none text-white"> LANDING PAGE&nbsp; |</a></li>
+                    <li class="list-inline-item"><a href="#" class="text-decoration-none text-white"> MAIN HOME&nbsp; |</a></li>
+                    <li class="list-inline-item"><a href="#" class="text-white"><i class="fa-solid fa-volume-high"></i></a></li>
+                    <li class="list-inline-item"><a href="#" class="text-white"><i class="fa-solid fa-network-wired"></i></a></li>
+                    <li class="list-inline-item"><a href="#" class="text-white"><i class="fa-solid fa-power-off"></i></a></li>
+                    <li class="list-inline-item"><a href="#" class="text-white"><i class="fa-solid fa-phone"></i></a></li>
+                    <li class="list-inline-item"><a href="#" class="text-white"><i class="fa-solid fa-location-dot"></i></a></li>
+                    <li class="list-inline-item"><a href="#" class="text-white"><i class="fa-solid fa-file-signature"></i></a></li>
+                    <li class="list-inline-item"><a href="#" class="text-white"><i class="fa-solid fa-users"></i></a></li>
+                </ul>
+            </div>
+         </div>
+        <!-- top navbar end -->
+
+         <!-- header start -->
+          <div class="row mt-4">
+            <div class="col-sm-1 pt-1">
+                <img src="static/IMG/logo1.png" alt="" class="w-100">
+            </div>
+            <div class="col-sm-9 pt-1">
+                <h2 class="fw-bold" style="color: rgb(225, 99, 46); font-size: 27px;">भारत रत्न बाबासाहेब भीमराव अम्बेडकर राजकीय इंजीनियरिंग कॉलेज प्रतापगढ़</h2>
+                <h5 class="fw-bold" style=" color: rgb(16, 80, 182); font-size:18px;">BHARAT RATNA BABASAHEB BHIMRAO AMBEDKAR RAJKIYA ENGINEERING COLLEGE PRATAPGARH</h5>
+                <h5 class="fw-bold" style="color: black; font-size: 18px;">(State Funded Government Institute and an Associated College of AKTU Lucknow)</h5>
+            </div>
+            <div class="col-sm-2 text-center">
+                <img src="static/IMG/logo2.png" alt="" class="w-50">
+                <p class="text-center fw-bold pt-1">College Code-1216</p>
+            </div>
+          </div>
+         <!-- header end -->
+
+         <!-- navbar start -->
+  <div class="row" style="background-color:rgb(16, 80, 182);">
+            <div class="col-sm-12">
+                  <nav class="navbar navbar-expand-lg mx-5 fw-semibold" style="background-color:rgb(16, 80, 182); font-size:14px;">
+  <div class="container-fluid">
+    <a class="navbar-brand" href="#"></a>
+    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+      <span class="navbar-toggler-icon"></span>
+    </button>
+    <div class="collapse navbar-collapse" id="navbarSupportedContent">
+      <ul class="navbar-nav  mx-auto mb-2 mb-lg-0">
+        <li class="nav-item">
+          <a class="nav-link active text-light" aria-current="" href="{% url 'index' %}"> HOME &nbsp;&nbsp; | </a>
+        </li>
+        <li class="nav-item">
+          <a class="nav-link active text-light" href="{% url 'about' %}"> ABOUT&nbsp;RECP &nbsp;&nbsp; | </a>
+        </li>
+            <li class="nav-item dropdown dropdown-toggle-bg-primary">
+          <a class="nav-link dropdown-toggle text-white" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+              DEPARTMENT &nbsp;&nbsp; 
+          </a>
+          <ul class="dropdown-menu fw-bold " style="background-color: rgb(16, 80, 182); border: 2px solid white;">
+            <li class="border-bottom border-1 border-white"><a class="dropdown-item text-white fw-semibold" href="computer"> <i class="fa-solid fa-arrow-up-right-from-square" style="color: #ffffff;"></i> COMPUTER SCIENCE ENGINEERING</a></li>
+            <li class="border-bottom border-1 border-white"><a class="dropdown-item text-white fw-semibold" href="civil"> <i class="fa-solid fa-arrow-up-right-from-square" style="color: #ffffff;"></i> CIVIL ENGINEERING</a></li>
+            <li class="border-bottom border-1 border-white"><a class="dropdown-item text-white fw-semibold" href="mechanical"> <i class="fa-solid fa-arrow-up-right-from-square" style="color: #ffffff;"></i> MECHANICAL ENGINEERING</a></li>
+            <li><a class="dropdown-item text-white fw-semibold" href="electrical"> <i class="fa-solid fa-arrow-up-right-from-square" style="color: #ffffff;"></i> ELECTRICAL ENGINEERING</a></li>
+          </ul>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link active text-light" aria-current="page" href="gallery">|&nbsp; &nbsp;  GALLERY &nbsp; &nbsp;  |</a>
+        </li>
+         <li class="nav-item">
+          <a class="nav-link active text-light" aria-current="page" href="contact"> CONTACT&nbsp;US &nbsp; &nbsp; </a>
+        </li>
+          </ul>
+        </li>
+      </ul>
+    </div>
+  </div>
+</nav>
+            </div>
+        </div>
+         <!-- navbar end -->
+
+         <!-- body start -->
+
+        {% block main %}
+
+        {% endblock %}
+
+         <!-- body end -->
+
+         <!-- footer start -->
+        <div class="row pt-5 text-white mt-4" style="background-color: rgb(7, 43, 100);">
+            <div class="col-sm-4 ps-5">
+                <h5 class="fw-bold border-start border-5 border-white ps-3">Bharat Ratna Babasaheb Bhimrao <br>Ambedkar Rajkiya Engineering College, <br>Pratapgarh </h5>
+                <p>Gram - Shivsat, Tehsil - Raniganj, Pratapgarh <br>(UP) - 230127. <br>director@recp.ac.in</p>
+                <a  class="p-2 mb-3 btn btn-light" style="border-radius: 20px;" href="{% url 'adminlogin' %}"> Web Information Manager </a>
+            </div>
+            <div class="col-sm-2">
+           <h5 class="fw-bold border-start border-5 border-white">&nbsp; Quick Links </h5>
+           <ul class="list-unstyled">
+            <li><a href="" class="text-decoration-none text-white">AKTU</a></li>
+            <li><a href="" class="text-decoration-none text-white">AICTE</a></li>
+            <li><a href="" class="text-decoration-none text-white">Circulars</a></li>
+            <li><a href="" class="text-decoration-none text-white">NPTEL</a></li>
+            <li><a href="" class="text-decoration-none text-white">AKTU ERP </a></li>
+           </ul>
+            </div>
+            <div class="col-sm-2">
+          <h5 class="fw-bold border-start border-5 border-white">&nbsp; College Cell </h5>
+           <ul class="list-unstyled">
+            <li><a href="" class="text-decoration-none text-white">Anti-Ragging Cell</a></li>
+            <li><a href="" class="text-decoration-none text-white">Placement Cell</a></li>
+            <li><a href="" class="text-decoration-none text-white">Grievance Redressal</a></li>
+            <li><a href="" class="text-decoration-none text-white">IQAC Cell</a></li>
+            <li><a href="" class="text-decoration-none text-white"> Faculty Directory </a></li>
+            <li><a href="" class="text-decoration-none text-white">Department</a></li>
+           </ul>
+            </div>
+            <div class="col-sm-4 ps-5">
+            <h5 class="fw-bold border-start border-5 border-white">&nbsp; Policies </h5>
+           <ul class="list-unstyled">
+            <li><a href="" class="text-decoration-none text-white">Disclaimer</a></li>
+            <li><a href="" class="text-decoration-none text-white">Privacy Policy</a></li>
+            <li><a href="" class="text-decoration-none text-white">Hyperlinking Policy</a></li>
+            <li><a href="" class="text-decoration-none text-white">Copyright Policy</a></li>
+           </ul>
+            </div>
+            <div class="row text-center pt-2" style="background-color:rgb(18, 62, 134);">
+                <div class="col-sm-12">
+                    <p style="font-size: large;">© 2025 Rajkiya Engineering College Pratapgarh | Powered by <span class="fw-bold"> Softpro India Computer Technologies (P) Ltd. </span></p>
+                </div>
+            </div>
+        </div>
+         <!-- footer end -->
+
+        </div>
+
+        <!-- outer end -->
+    <script src="{% static 'JS/bootstrap.bundle.js' %}"></script>
+        </body>
+</html>

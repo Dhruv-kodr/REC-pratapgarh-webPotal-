@@ -1,0 +1,62 @@
+{% extends 'parent.html' %}
+{% load static %}
+
+{% block main %}
+
+<!-- top text-bi start -->
+ <div class="row px-5 mb-5 text-white" style="background: linear-gradient(rgba(50, 49, 49, 0.5),rgba(70, 68, 68, 0.5)),url(static/IMG/bg.webp); background-repeat: no-repeat; background-size: cover; background-attachment: fixed; padding: 100px;">
+    <div class="col-sm-12">
+        <h3 class="fw-bold"> &nbsp;&nbsp;Contact Details </h3>
+        <p class="fw-semibold"> &nbsp;&nbsp; Home >> Contact Deta </p>
+    </div>
+ </div>
+<!-- top text-bi end -->
+
+<!-- body start -->
+ <div class="row mx-5">
+    <div class="col-sm-7">
+       <h5 class="fw-bold" style="color: rgb(16,80,182);"> <i class="fa-solid fa-location-dot fa-bounce fs-5"></i>  Get in Touch</h5> 
+       <hr style="width: 20%;">
+       <p style="font-size: small; font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;"> <span class="fw-bold text-secondary">Address:</span>&nbsp; Rajkiya Engineering College, Utraula Road, Pratapgrah 271 002 (U. P.)</p>
+        <p style="font-size: small; font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;"> <span class="fw-bold text-secondary">Phone:</span>&nbsp; 05444-252003</p>
+        <p style="font-size: small; font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;"> <span class="fw-bold text-secondary">Email:</span>&nbsp; recpratapgarh@gmail.com</p>
+        <h6 class="fw-semibold" style="color: rgb(16,80,182);"> <i class="fa-solid fa-phone fa-bounce fs-5"></i> For Admission/Registration queries:</h6>
+         <hr style="width: 45%;">
+         <p style="font-size: small; font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;"> <span class="fw-bold text-secondary">Phone:</span>&nbsp; +91 9716942557</p>
+         <h6 class="fw-semibold" style="color: rgb(16,80,182);"> <i class="fa-solid fa-envelope fa-bounce fs-5"></i> Director Office:</h6>
+          <hr style="width: 20%;">
+         <p style="font-size: small; font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;"> <span class="fw-bold text-secondary">Phone:</span>&nbsp; +91 9716942557</p>
+         <p style="font-size: small; font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;"> <span class="fw-bold text-secondary">Email:</span>&nbsp; director@recp.ac.in</p>
+    </div>
+    <div class="col-sm-5 border border-5 border-black pt-4 pe-3 ps-3 pb-2 shadow rounded-4">
+        <h5 class="fw-bold" style="color: rgb(16,80,182);"> Contact Us</h5>
+        <hr style="width: 20%;"> 
+        <form action="" method="post" class="py-4" style="font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+    {% csrf_token %}
+     Name :
+    <input type="text" name="name" id="" placeholder="Enter Your Name...." class="form-control">
+    <br>
+     Contact No. :
+    <input type="phone" name="contactno" id="" placeholder="Enter Your Contact No....." class="form-control">
+    <br>
+     Email Id :
+    <input type="email" name="email" id="" placeholder="Enter Your Email Id...." class="form-control">
+    <br>
+    Select Purpose :
+    <select name="purpose" id="" class="form-control">
+        <option value="">--select option--</option>
+        <option value="Enquiry">Enquiry</option>
+        <option value="Complain">Complain</option>
+        <option value="Feedback">Feedback</option>
+    </select>
+    <br>
+     Message :
+    <textarea name="message" id="" placeholder="Enter Your Message...." class="form-control"></textarea>
+    <br>
+    <input type="submit" class="w-50 shadow text-white" style="background-color: rgb(16,80,182);">
+</form>
+    </div>
+ </div>
+<!-- body end -->
+
+{% endblock %}

@@ -1,0 +1,348 @@
+{% extends 'parent.html' %}
+{% load static %}
+ {% block main %}
+ 
+ 
+         <!-- slider start -->
+          <div class="row">
+            <!-- img start -->
+            <div class="col-sm-8 p-0 pe-2">
+                <img src="static/IMG/recparatapharh.jpg" alt="" class="w-100 h-100">
+            </div>
+            <!-- img end -->
+             <!-- notices start -->
+            <div class="col-sm-4 border border-1 border-secondary bg-white">
+                <h5 class="text-center p-2 mt-2 mb-1" style="background-color:rgb(16, 80, 182); color: white;  border: 2px dotted white;"> Notices & Events </h5>
+                <ul class="list-unstyled list-inline p-2" style="background-color: rgb(16, 80, 182);">
+                    <li class="list-inline-item bg-white border border-2 border-white rounded-pill p-2 "><a class="nav-link active" href="#" class="text-decoration-none text-white"> General Notices &nbsp;</a></li>
+                     <li class="list-inline-item"><a href="#" class="text-decoration-none text-white"> Exam Notices &nbsp;&nbsp;&nbsp;</a></li>
+                      <li class="list-inline-item"><a href="#" class="text-decoration-none text-white"> Events &nbsp;&nbsp;&nbsp;</a></li>
+                </ul>
+               <marquee behavior="" direction="up" scrollamount="10" onmouseover="stop()" onmouseout="start()" loop="-1">
+
+                {% for i in updates %}
+                <p><i class="fa-solid fa-volume-low text-danger"></i> {{i.notification}}</p>
+                <hr>
+                {% endfor %}
+
+               </marquee>
+            </div>
+          </div>
+          <!-- notices end -->
+
+         <!--Announcement start  -->
+ <div class="row ps-2">
+        <div class="col-sm-2 mt-1 text-white d-flex justify-content-around  py-2 " style="background-color: rgb(16, 80, 182);" >
+          <h5 class="fw-bold text-center">Notices</h5><i class="fa-solid fa-play my-auto"></i>
+        </div>
+        <div class="col-sm-10 my-auto  border border-1 border-secondary py-1 bg-white">
+          <marquee behavior="" direction="" onmouseover="stop()" onmouseout="start()" >
+            <span class="fw-semibold"
+              ><img src="static/IMG/new-star.gif" alt="" width="45vw" /><a
+                class="text-decoration-none"
+                href="" style="color: rgb(16, 80, 182);"
+                > Second Class Test of B.Tech IInd and Ivth Sem (2024-25) || &nbsp;
+              </a>
+            </span>
+            <span class="fw-semibold"
+              ><img src="static/IMG/new-star.gif" alt="" width="45vw" /><a
+                class="text-decoration-none"
+                href="" style="color: rgb(16, 80, 182);"
+                > RECP Fee-Structure 2025-26 || &nbsp;
+              </a></span
+            >
+            <span class="fw-semibold"
+              ><img src="static/IMG/new-star.gif" alt="" width="45vw" /><a
+                class="text-decoration-none"
+                href="" style="color: rgb(16, 80, 182);"
+                > First Class Test of B.Tech IInd and Ivth Sem (2024-25)</a
+              >
+            </span>
+          </marquee>
+        </div>
+      </div>
+         <!--Announcement end  -->
+
+         <!-- About start -->
+          <div class="row mx-5">
+            <div class="col-sm-12 my-5">
+                <h2 class="fw-bold border-bottom border-1 border-secondary pb-3" style="color: rgb(16, 80, 182); font-size: 26px;">ABOUT BHARAT RATNA BABASAHEB BHIMRAO AMBEDKAR RAJKIYA ENGINEERING COLLEGE, PRATAPGARH</h2>
+                <div style="text-align: justify; font-size: medium;">
+               <p style="font-size: larger; font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif">In order to expand the reach of quality technical education in the State of Uttar Pradesh, the government has decided to establish the engineering colleges in the districts of Basti, Gonda, Mirzapur, and Pratapgarh. As part of this initiative, Department of Technical Education, Government of Uttar Pradesh, through Office Memorandum No. 2053/16-1-2023-14(54)/2014, Lucknow, dated: August 2, 2023, has granted approval for the commencement of the Rajkiya Engineering College Pratapgarh in the district of Pratapgarh from the academic session 2023–24.</p>
+
+                <p style="font-size: larger; font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">In accordance with this decision, the Rajkiya Engineering College Pratapgarh is a state-funded government engineering college and is presently affiliated with Dr. A.P.J. Abdul Kalam Technical University, Lucknow. The construction of the college is underway, therefore administrative and academic activities are presently conducted at Kamla Nehru Institute of Technology, Sultanpur.</p>
+
+                <p style="font-size: larger; font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">As per the decision of the state government, Rajkiya Engineering College Pratapgarh will be operated from its own campus from the academic session 2025-26. The construction work of the college, along with other infrastructural developments, is in full swing and to be completed very soon. Following the completion of construction and the development of necessary infrastructure, the college will be operated as a fully functional government engineering college, in line with other state-run technical institutions in Uttar Pradesh. [GO Attached]  </p>
+                </div>
+            </div>
+          </div>
+         <!-- About end -->
+
+         <!-- Our mentors start -->
+                    <div class="row justify-content-center g-4 py-5 mb-5" style="background-color: rgb(13, 48, 105);">
+            <h3 class="fw-bold text-center text-white mb-3"> Our Mentors </h3>
+  <div class="col-sm-3" style="border-radius: 20px;">
+    <div class="card text-center h-100 border border-light border-2" style="border-radius: 20px;">
+     <div class="card-body text-white" style="border-radius: 20px; background-color: rgb(33, 66, 118); border: 2px dotted white;">
+    <img src="static/IMG/smt.jpg" class="rounded-circle border border-white border-3 mb-3" style="width: 120px; height: 120px; object-fit: cover;"  alt="">
+    <h6 class=" card-title fw-bold "> Smt. Anandiben Patel </h6>
+    <p class="card-text mx-auto border-top border-2 border-secondary" style="width: 70%;  font-size:13px; color:rgb(234, 228, 228);" > Hon'ble Chancellor <br> Governor, Utter Pradesh </p>
+     </div>
+    </div>
+  </div>
+  <div class="col-sm-3" style="border-radius: 20px;">
+    <div class="card text-center h-100 border border-light border-2" style="border-radius: 20px;">
+     <div class="card-body text-white" style=" border-radius: 20px; background-color: rgb(33, 66, 118); border: 2px dotted white;">
+    <img src="static/IMG/yogi.jpg" class="rounded-circle border border-white border-3 mb-3" style="width: 120px; height: 120px; object-fit: cover;"  alt="">
+    <h6 class="card-title fw-bold"> Shri Yogi Adityanath </h6>
+    <p class="card-text mx-auto border-top border-2 border-secondary" style="width: 70%;  font-size:13px; color: rgb(234, 228, 228);"> Hon'ble Chief Minister <br> Utter Pradesh </p>
+     </div>
+    </div>
+  </div>
+  <div class="col-sm-3" style="border-radius: 20px;">
+    <div class="card text-center h-100 border border-light border-2" style="border-radius: 20px;">
+     <div class="card-body text-white" style="border-radius: 20px; background-color: rgb(33, 66, 118); border: 2px dotted white;">
+    <img src="static/IMG/ashish.jpg" class="rounded-circle border border-white border-3 mb-3" style="width: 120px; height: 120px; object-fit: cover;"  alt="">
+    <h6 class="card-title fw-bold"> Shri Ashish Patel </h6>
+    <p class="card-text  mx-auto border-top border-2 border-secondary" style="width: 70%;  font-size:13px; color: rgb(234, 228, 228);"> Hon'ble Minister <br> Technical Education, U.P. </p>
+     </div>
+    </div>
+  </div>
+   <div class="col-sm-3" style="border-radius: 20px;">
+    <div class="card text-center h-100 border border-light border-2" style="border-radius: 20px; ">
+     <div class="card-body text-white" style="border-radius: 20px; background-color: rgb(33, 66, 118); border: 2px dotted rgb(234, 228, 228);">
+    <img src="static/IMG/jp.jpg" class="rounded-circle border border-white border-3 mb-3" style="width: 120px; height: 120px; object-fit: cover;"  alt="">
+    <h6 class="card-title fw-bold"> Prof. J.P. Pandey </h6>
+    <p class="card-text  mx-auto border-top border-2 border-secondary" style="width: 70%; font-size:13px; color: rgb(234, 228, 228);"> Hon'ble Vice Chancellor <br> Dr. APJAKTU </p>
+     </div>
+    </div>
+  </div>
+</div>
+         <!-- Our mentors end -->
+
+         <!-- director start -->
+          <div class="row mx-5">
+            <div class="col-sm-12 mb-2 border-bottom border-1 border-secondary">
+                <h2 class="fw-bold" style="color: rgb(16, 80, 182);">Director's Message</h2>
+            </div>
+            <div class="row mx-auto mt-2">
+                <div class="col-sm-3">
+              <img src="static/IMG/director.jpeg" alt="" class="w-100 h-100 shadow-lg">
+                </div>
+                        <div class="col-sm-9" style="text-align: justify; font-size: medium;">
+                <p style=" font-size: larger; font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif">It gives me great pleasure to welcome you to Rajkiya Engineering College Pratapgarh, a state funded government engineering college, started in the academic session 2023-24 by the Government of Uttar Pradesh. The college presently offers four undergraduate programs in Computer Science and Engineering (CSE), Electrical Engineering (EE), Civil Engineering (CE), and Mechanical Engineering (ME) each with an intake of 60, and their curricula are carefully designed to meet current academic and industry standards.  </p>
+
+                <p style=" font-size: larger; font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif">During its formative phase, the college is temporarily operating from the campus of Kamla Nehru Institute of Technology (KNIT), Sultanpur and an associated college of Dr APJ Abdul Kalam Technical University Uttar Pradesh, Lucknow. This collaboration ensures that our academic practices align with established quality benchmarks while the permanent campus at Pratapgarh is being developed.</p>
+
+                <p style=" font-size: larger; font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif">With extensive experience in Artificial Intelligence, Machine Learning, Vision and Data Science, I firmly believe that the future of engineering education must be interdisciplinary, research-oriented, and closely integrated with real-world applications. At REC Pratapgarh, our academic vision is rooted in this belief - combining strong theoretical foundations with hands-on learning, collaborative research, and meaningful industry engagement.</p>
+            </div>
+          </div>
+              <div class="row mx-2">
+                                  <div class="col-sm-12 pt-4" style="text-align: justify; font-size: medium;">
+                    <p style=" font-size: larger; font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif">We are committed to establishing:</p>
+                    <ul>
+                        <li style=" font-size: larger; font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif">State-of-the-art Laboratories and Smart Classrooms – Equipped with advanced tools for design, development, analysis and diagnostics across all disciplines.</li><br>
+                        <li style=" font-size: larger; font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif">A rigorous, Outcome-Based Education (OBE) system in line with AICTE and NBA/NAAC guidelines, to ensure students gain measurable skills and competencies.</li><br>
+                        <li style=" font-size: larger; font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif">A strong emphasis on faculty development and research, encouraging innovation, publications, and advanced technical mentorship.</li><br>
+                        <li style=" font-size: larger; font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif">Active industry-academia partnerships, facilitating expert talks, internships and training, and live projects in areas like smart infrastructure, renewable energy, healthcare, embedded systems, IoT, and AI applications.</li><br>
+                        <li style=" font-size: larger; font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif">An ecosystem that supports entrepreneurship, innovation, and career excellence, preparing students for higher studies, competitive exams, and leadership roles in the technology world.</li><br>
+                        <li style=" font-size: larger; font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif">Above all, REC Pratapgarh is dedicated to fostering an inclusive and equitable environment that empowers every student to grow in knowledge, skill, and opportunity.</li><br>
+                    </ul>
+                    <h3 class="fw-bold pb-1" style="color: rgb(16, 80, 182); font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif">Prof. Yogendra Narain Singh</h3>
+                    <h5 class="fw-bold" style="font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif">Director of Rajkiya Engineering College Pratapgarh </h5>
+                    <h5 class="fw-bold" style="font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif">Email : <a href="" class="fw-bold">director@recp.ac.in</a> and <a href="" class="fw-bold my-4"> recpratapgarh@gmail.com</a> <br> <a href="" class="fw-bold">Director Profile</a></h5>
+                </div>
+              </div>
+          </div>
+         <!-- director end -->
+
+         <!-- Our courses start -->
+        <div style="background: linear-gradient(rgba(44, 20, 255, 0.5),rgba(17, 11, 75, 0.5)),url(static/IMG/bg.webp); background-repeat: no-repeat; background-size: cover; background-attachment: fixed;">
+               <div class="row pt-4 pb-4 p-0 mt-5">
+            <div class="col-sm-12">
+              <h2 class="text-center text-white fw-bold">Explore Our Departments</h>
+                 <hr class=" mx-auto border-solid border-5 border-white" style="width: 20%;">
+            </div>
+          </div>
+<div class="row pt-4 pb-5 px-3">
+  {% for i in depts %}
+            <div class="col-sm-3 px-3 mx-auto">
+              <div class="card h-100">
+  <img src="static/IMG/civil.jpg" class="card-img-top" alt="...">
+  <div class="card-body">
+    <h5 class="card-title">{{i.deptname}}</h5>
+    <p class="card-text" style="color: rgb(151, 147, 147);">{{i.deptldesc}}</p>
+    </div>
+    <div class="row">
+      <div class="col-sm-7 py-2 text-center">
+    
+      <a href="#" class="btn fw-bold text-white border border-2 rounded-5 gap-3" style="background-color:rgb(25, 25, 106);"> View Details </a></div>
+        <div class="col-sm-5 py-2 mt-2 ">
+   <i class="fa-solid fa-users" style="font-size: small;"></i> <span style="text-align:center;">60+ Seats</span>
+   </div>
+  </div>
+</div>
+            </div>
+
+            {% endfor %}
+            
+          </div>
+        </div>
+         <!-- Our courses end -->
+
+         <!-- facilites start -->
+          <div class="row my-4">
+            <div class="col-sm-12 text-center">
+              <h2 class="fw-bold" style="color: rgb(16, 80, 182);">Infrastructure and other facilities</h2>
+              <h5 class="fw-semibold" style="color: rgb(91, 91, 91);">(to be operational within a few months)</h5>
+              <hr class="mx-auto border-solid border-5 border-primary" style="width:5%;">
+
+              <!-- facility cards start -->
+              <div class="row mx-5 pb-5 pt-2">
+                <div class="col-sm-3">
+                  <div class="card shadow-lg" style="width: 18rem;">
+                 <i class="fa-solid fa-language  mx-auto pt-3" style="font-size: 5vb; color: rgb(16, 80, 182);" ></i>
+  <div class="card-body">
+    <p class="card-text text-center"> State Of The Art Language Lab And Other Applied Science Laboratories </p>
+  </div>
+</div>
+                </div>
+                <div class="col-sm-3">
+                                 <div class="card shadow-lg" style="width: 18rem;">
+                <i class="fa-solid fa-bolt  mx-auto pt-3" style="font-size: 5vb; color: rgb(16, 80, 182);" ></i>
+  <div class="card-body">
+    <p class="card-text text-center"> State Of The Art Electrical Engineeing Laboratories </p>
+  </div>
+</div>
+                </div>
+                <div class="col-sm-3">
+                    <div class="col-sm-3">
+                                 <div class="card shadow-lg" style="width: 18rem;">
+                <i class="fa-solid fa-gears  mx-auto pt-3" style="font-size: 5vb; color: rgb(16, 80, 182);"></i>
+  <div class="card-body">
+    <p class="card-text text-center"> State Of The Art Mechanical Engineeing Laboratories </p>
+  </div>
+</div>
+                </div>
+                </div>
+                <div class="col-sm-3">
+                    <div class="col-sm-3">
+                                 <div class="card shadow-lg" style="width: 18rem;">
+               <i class="fa-solid fa-compass-drafting mx-auto pt-3" style="font-size: 5vb; color: rgb(16, 80, 182);"></i>
+  <div class="card-body">
+    <p class="card-text text-center"> State Of The Art Civil Engineeing Laboratories </p>
+  </div>
+</div>
+                </div>
+                </div>
+              </div>
+              <!-- facility cards end -->
+            </div>
+          </div>
+         <!-- facilites end -->
+
+         <!-- Events start -->
+      <div class="container">
+        <div class="row mt-5">
+          <div class="col-sm-10">
+            <h2 style="border-left: 5px solid rgb(2, 100, 213)" class="fw-bold px-3 nu1">Events At RECP Pratapgarh</h2>
+          </div>
+        </div>
+        <div class="row p-3">
+          {% for i in events %}
+            <div class="col-sm-4 mx-auto p-3">
+            <div class="card p-2 rounded-0 shadow h-100 " style="border: 2px dashed blue;">
+              <div class="row" >
+                <div class="col-sm-4 my-auto text-center border-end border-3 border-primary">
+                  <h3 class="text-primary">{{i.edate}}</h3>
+                </div>
+                <div class="col-sm-8">
+                  <h5>{{i.etitle}}</h5>
+                   <p>{{i.edesc}}</p>
+                </div>
+              </div>
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+      </div>
+
+      <!-- Events end -->
+
+      <!-- courses start -->
+       <div class="row p-3 px-5 text-center">
+        <div class="col-sm-12 pb-4">
+          <h2 class="text-center fw-bold" style="color: rgb(16, 80, 182);">Our Courses</h2>
+          </div>
+          {% for i in course %}
+          <div class="col p-2">
+            <div class="card p-2 shadow h-100">
+              <h4 class="text-white rounded-2 p-2" style="background-color: rgb(109, 19, 193);">{{i.cname}}</h4>
+              <p>{{i.description}}</p>
+            </div>
+          </div>
+          {% endfor %}
+        </div>
+      
+      <!-- courses end -->
+
+         <!-- gallery start -->
+        <div class="row">
+          <div class="col-sm-12">
+            <h2 class="text-center fw-bold" style="color: rgb(16, 80, 182);">Our Gallery</h2>
+            <hr class="mx-auto border-solid border-5 border-primary" style="width: 5%;">
+            <div class="row mx-5 pt-4 mb-4">
+              <div class="col-sm-3">
+                <img src="static/IMG/img1.jpg" alt="" class="w-100 shadow-lg" style=" height:75%; border-radius: 20px;">
+              </div>
+              <div class="col-sm-3">
+                   <img src="static/IMG/img2.jpg" alt="" class="w-100 shadow-lg" style=" border-radius: 20px;">
+              </div>
+              <div class="col-sm-3">
+                   <img src="static/IMG/img3.jpg" alt="" class="w-100 shadow-lg" style=" border-radius: 20px;">
+              </div>
+              <div class="col-sm-3">
+                   <img src="static\IMG\img04.jpg" alt="" class="w-100 shadow-lg" style="height: 75%; border-radius: 20px;">
+              </div>
+            </div>
+          </div>
+        </div>
+         <!-- gallery end -->
+
+         <!-- mini cards start -->
+          <div class="container">
+            <div class="row ms-5">
+            <div class="col-sm-3">
+             <div class="card" style="width: 18rem; height: 80px; width: 100%;">
+            <img src="static\IMG\fc1.jpg" alt="" style=" height: 20vb;">
+  <div class="card-body">
+  </div>
+</div>
+            </div>
+            <div class="col-sm-3">
+                         <div class="card p-2" style="width: 18rem; width: 100%; height:95%">
+            <img src="static\IMG\fc2.jpg" alt="" style="height: 15vb;">
+  <div class="card-body">
+  </div>
+</div>
+            </div>
+            <div class="col-sm-3">
+           <div class="card" style="width: 18rem; height: 80px; width: 100%;">
+            <img src="static\IMG\fc1.jpg" alt="" style=" height: 20vb;">
+  <div class="card-body">
+  </div>
+</div>
+            </div>
+            <div class="col-sm-3">
+                       <div class="card p-2" style="width: 18rem; width: 100%; height:95%">
+            <img src="static\IMG\fc2.jpg" alt="" style="height: 15vb;">
+  <div class="card-body">
+  </div>
+</div>
+            </div>
+          </div>
+          </div>
+         <!-- mini cards end -->
+
+{% endblock %}
+  

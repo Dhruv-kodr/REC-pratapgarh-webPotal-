@@ -1,0 +1,42 @@
+{% extends 'layout.html' %}
+
+{% block main %}
+
+
+
+<div class="row mt-4">
+    <div class="col-sm-8 mx-auto shadow p-4">
+        <h3>ADD EVENT</h3>
+        <div class="row">
+            <div class="col-sm-3 p-2">
+                 Enter Title :
+                 <br>
+                 <br>
+                 <br><br>
+                  Enter Date :
+                  <br>
+                 <br>
+                 <br><br>
+                  Enter Description
+            </div>
+            <div class="col-sm-9 p-2 text-center">
+                 <form action="" method="post">
+    {% csrf_token %}
+   
+    <input type="text" name="etitle" id="" class="form-control rounded-0">
+    <br><br>
+   
+    <input type="text" name="edate" id="" class="form-control rounded-0">
+    <br><br>
+
+    <input type="text" name="edesc" id="" class="form-control rounded-0">
+    <br><br>
+    <input type="submit" class="w-50 btn-warning btn rounded-0 shadow" value="Add Event">
+</form>
+            </div>
+        </div>
+       
+    </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,37 @@
+{% extends 'parent.html' %}
+{% load static %}
+
+{% block main %}
+
+<!-- top text-bi start -->
+ <div class="row px-5 mb-5 text-white" style="background: linear-gradient(rgba(50, 49, 49, 0.5),rgba(70, 68, 68, 0.5)),url(static/IMG/bg.webp); background-repeat: no-repeat; background-size: cover; background-attachment: fixed; padding: 100px;">
+    <div class="col-sm-12">
+        <h3 class="fw-bold"> &nbsp;&nbsp;Login  </h3>
+        <p class="fw-semibold"> &nbsp;&nbsp; Home >> Login </p>
+    </div>
+ </div>
+<!-- top text-bi end -->
+
+<!-- body start -->
+ <div class="row mx-5">
+    <div class="col-sm-7">
+        <img src="static\IMG\login.jpg" alt="" class="rounded-3 w-75">
+    </div>
+    <div class="col-sm-4 border border-5 border-black pt-4 pe-3 ps-3 pb-2 shadow rounded-4 ms-5">
+        <h5 class="fw-bold" style="color: rgb(16,80,182);"> Login</h5>
+        <hr style="width: 12%;"> 
+        <form action="" method="post" class="py-4" style="font-family:Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;">
+{% csrf_token %}
+    Enter Mail Id :
+    <input type="email" name="email" id="" placeholder="Enter Your Email Id...." class="form-control">
+    <br><br>
+    Enter Password :
+    <input type="password" name="password" id="" placeholder="Enter Your Password...." class="form-control">
+    <br><br>
+    <input type="submit" class="w-50 shadow text-white" style="background-color: rgb(16,80,182);">
+</form>
+    </div>
+</div>
+<!-- body end -->
+
+{% endblock %}

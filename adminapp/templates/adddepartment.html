@@ -1,0 +1,38 @@
+{% extends 'layout.html' %}
+
+{% block main %}
+
+
+
+<div class="row mt-4">
+    <div class="col-sm-8 mx-auto shadow p-4">
+        <h3>ADD DEPARTMENT</h3>
+        <div class="row">
+            <div class="col-sm-3 p-2">
+                 Enter Department Name :
+                 <br>
+                 <br><br><br>
+                  Enter short Discription :
+                  <br><br><br>
+                  Enter Long Discription :
+            </div>
+            <div class="col-sm-9 p-2 text-center">
+                 <form action="" method="post">
+    {% csrf_token %}
+   
+    <input type="text" name="deptname" id="" class="form-control rounded-0">
+    <br><br>
+   
+    <input type="text" name="deptsdesc" id="" class="form-control rounded-0">
+    <br>
+    <textarea type="text" name="deptldesc" id="" class="form-control rounded-0"></textarea>
+    <br>
+    <input type="submit" value="ADD DEPARTMENT" class="w-50 btn-warning btn rounded-0 shadow">
+</form>
+            </div>
+        </div>
+       
+    </div>
+</div>
+
+{% endblock %}

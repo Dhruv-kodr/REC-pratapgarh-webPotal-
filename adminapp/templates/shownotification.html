@@ -1,0 +1,20 @@
+{% extends 'layout.html' %}
+
+{% block main %}
+
+        <h3 class=" mx-auto border-bottom border-5 border-primary" style="width: 18%;">ALL NOTIFICATION</h3>
+
+        <div class="row p-3">
+            {% for i in news %}
+            <div class="col-sm-3 p-2 text-center">
+                <div class="card p-2 shadow">
+                    <h6 class="d-flex" style="justify-content: space-between;">{{forloop.counter}}<a href="{% url 'deletenotification' i.id%}"> <i class="fa-solid fa-trash text-danger fs-4 fa-shake"></i></a></h6>
+                <h5>{{i.title}}</h5>
+                <h6>{{i.notification}}</h6>
+                </div>
+            </div>
+            {% endfor %}
+        </div>
+
+
+{% endblock %}

@@ -1,0 +1,25 @@
+{% extends 'layout.html' %}
+
+{% block main %}
+<h1>ALL EVENTS</h1>
+
+<table class="table table-dark table-striped">
+    <tr>
+        <th>S.No</th>
+        <th>Event Title</th>
+        <th>Date</th>
+        <th>Description</th>
+        <th>Action</th>
+        </tr>
+    {% for i in event %}
+    <tr>
+        <td>{{forloop.counter}}</td>
+        <td>{{i.etitle}}</td>
+        <td>{{i.edate}}</td>
+        <td>{{i.edesc}}</td>
+        <td><a href="{% url 'deleteevent' i.id%}" class="btn btn-danger"><i class="fa-solid fa-delete-left"></i></a></td>   
+    </tr>
+    {% endfor %}
+</table>
+
+{% endblock %}

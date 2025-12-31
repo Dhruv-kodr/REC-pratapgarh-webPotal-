@@ -1,0 +1,37 @@
+{% extends 'layout.html' %}
+
+{% block main %}
+
+
+
+<div class="row mt-4">
+    <div class="col-sm-8 mx-auto shadow p-4">
+        <h3>ADD NOTIFICATION</h3>
+        <div class="row">
+            <div class="col-sm-3 p-2">
+                 Enter Title :
+                 <br>
+                 <br>
+                 <br>
+                 <br>
+                  Enter Notification :
+                  <br><br>
+            </div>
+            <div class="col-sm-9 p-2 text-center">
+                 <form action="" method="post">
+    {% csrf_token %}
+   
+    <input type="text" name="title" id="" class="form-control rounded-0">
+    <br><br>
+   
+    <input type="text" name="notification" id="" class="form-control rounded-0">
+    <br><br>
+    <input type="submit" class="w-50  btn rounded-0 shadow" style="border: 2px dashed rgb(176,19,223); color: rgb(187,33,243);" value="ADD NOTIFICATION">
+</form>
+            </div>
+        </div>
+       
+    </div>
+</div>
+
+{% endblock %}
